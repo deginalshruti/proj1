@@ -10,4 +10,4 @@ project for our web development subject
 
 working together to build our project
 # buying spare parts of motorcycle, booking service, checking service status 
-# hello World
+# a complete working automobile website 
